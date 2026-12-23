@@ -133,15 +133,6 @@ The analyses concern adult carob trees from one conservation collection. They do
 
 Scientific Institute, Mohammed V University in Rabat, Morocco.
 
-## Citation
-
-If using the datasets or analytical code, please cite the associated manuscript:
-
-Bencheikh, A., Moujahdi, C., Mohammadi, Z., Benkhnigue, O., and El Oualidi, J. *Assessing Sexual Dimorphism in Leaf Morphology of Carob Tree (Ceratonia siliqua L.) Using Quantitative Analysis and Machine Learning*. Manuscript submitted to *Trees – Structure and Function*.
-
-Repository: https://github.com/CM-SIAR/Carob-Leaf-Morphology
-
-The final publication details and DOI will be added when available.
 
 ## Acknowledgements
 
